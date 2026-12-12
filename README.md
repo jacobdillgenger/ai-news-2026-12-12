@@ -1,10 +1,11 @@
 # AI News · 12 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **29** digests · **72** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **30** digests · **80** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 13:22 | 8 | [2026-12-12_1322.md](2026-12-12_1322.md) | OpenAI, Google, and Anthropic rely on the same small group of data suppliers, study finds |
 | 12:57 | 4 | [2026-12-12_1257.md](2026-12-12_1257.md) | Studie zeigt: OpenAI, Google und Anthropic teilen sich dieselben Datenzulieferer |
 | 12:31 | 2 | [2026-12-12_1231.md](2026-12-12_1231.md) | Premier Inn, Gumtree and Jet2 among companies hit by latest cyber-attacks |
 | 12:14 | 2 | [2026-12-12_1214.md](2026-12-12_1214.md) | Провал GPT-6.2 ударил по кошельку OpenAI — теперь вся надежда на GPT-6.3 Astra |
