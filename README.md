@@ -1,10 +1,11 @@
 # AI News · 12 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **19** digests · **41** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **20** digests · **42** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 09:35 | 1 | [2026-12-12_0935.md](2026-12-12_0935.md) | Твердотельный аккумулятор с плотностью энергии 450 Вт·ч/кг и сульфидным электролитом. Fac… |
 | 09:08 | 1 | [2026-12-12_0908.md](2026-12-12_0908.md) | Новые дата-центры под угрозой: строительство огромного ЦОД в Техасе приостановлено |
 | 08:51 | 3 | [2026-12-12_0851.md](2026-12-12_0851.md) | Более 150 криптографов потребовали от OpenAI и Anthropic разрешить им ломать шифрование с… |
 | 08:22 | 2 | [2026-12-12_0822.md](2026-12-12_0822.md) | Успех Anthropic не даёт покоя OpenAI — создатель ChatGPT торопится на IPO уже в первой по… |
