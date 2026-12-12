@@ -1,10 +1,11 @@
 # AI News · 12 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **46** digests · **110** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **47** digests · **114** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 19:56 | 4 | [2026-12-12_1956.md](2026-12-12_1956.md) | OpenAI Comes Clean About Its Water Usage |
 | 19:27 | 2 | [2026-12-12_1927.md](2026-12-12_1927.md) | Германия заказала четыре спутника для инспекции и воздействия на другие аппараты |
 | 19:01 | 1 | [2026-12-12_1901.md](2026-12-12_1901.md) | Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers |
 | 18:44 | 2 | [2026-12-12_1844.md](2026-12-12_1844.md) | OpenAI reportedly sees major revenue slowdown |
