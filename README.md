@@ -1,10 +1,11 @@
 # AI News · 12 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **53** digests · **127** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **54** digests · **129** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 22:28 | 2 | [2026-12-12_2228.md](2026-12-12_2228.md) | Google Reportedly Pauses Work With AI Training-Data Provider Mercor |
 | 22:04 | 3 | [2026-12-12_2204.md](2026-12-12_2204.md) | GPT-6.3 Astra за 12 часов создала футуристическую игру в духе Cyberpunk 2077 |
 | 21:39 | 1 | [2026-12-12_2139.md](2026-12-12_2139.md) | В SK Group считают, что дефицит памяти дополнительно подстегнут ИИ-агенты и человекоподоб… |
 | 21:20 | 1 | [2026-12-12_2120.md](2026-12-12_2120.md) | Нейросеть оживила смартфон HTC, который не работал 11 лет |
