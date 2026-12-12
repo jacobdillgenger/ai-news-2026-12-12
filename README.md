@@ -1,10 +1,11 @@
 # AI News · 12 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **13** digests · **28** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **14** digests · **30** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 06:46 | 2 | [2026-12-12_0646.md](2026-12-12_0646.md) | Как узнать, какие авиакомпании предлагают Starlink: запущен сервис Starlink Finder |
 | 06:21 | 2 | [2026-12-12_0621.md](2026-12-12_0621.md) | L’IA et le rapt du futur : comment les géants de la tech imposent au monde leur vision de… |
 | 05:52 | 3 | [2026-12-12_0552.md](2026-12-12_0552.md) | Секретный китайский космоплан Shenlong рассекретили: спутники США заглянули внутрь |
 | 04:40 | 2 | [2026-12-12_0440.md](2026-12-12_0440.md) | В Китае создают сверхбыструю энергонезависимую память с рекордно низким энергопотребление… |
