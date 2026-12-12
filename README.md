@@ -1,10 +1,11 @@
 # AI News · 12 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **39** digests · **100** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **40** digests · **101** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 17:08 | 1 | [2026-12-12_1708.md](2026-12-12_1708.md) | Frankreich lässt Mirage-Jets mit Künstlicher Intelligenz fliegen |
 | 16:51 | 1 | [2026-12-12_1651.md](2026-12-12_1651.md) | Исследователь попросил ИИ проверить, не шпионят ли мониторы за людьми, и случайно взломал… |
 | 16:33 | 1 | [2026-12-12_1633.md](2026-12-12_1633.md) | Director Brad Bird on Ray Gunn, AI and his advice to new animators |
 | 15:42 | 3 | [2026-12-12_1542.md](2026-12-12_1542.md) | ChatGPT Plus vs Pro: What do you get with these pricy subscription plans? |
