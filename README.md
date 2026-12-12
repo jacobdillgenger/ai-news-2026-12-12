@@ -1,10 +1,11 @@
 # AI News · 12 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **50** digests · **122** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **51** digests · **123** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 21:20 | 1 | [2026-12-12_2120.md](2026-12-12_2120.md) | Нейросеть оживила смартфон HTC, который не работал 11 лет |
 | 21:04 | 2 | [2026-12-12_2104.md](2026-12-12_2104.md) | Giving AI Delivery Robots Firearms Results in Terrifying Behavior |
 | 20:41 | 3 | [2026-12-12_2041.md](2026-12-12_2041.md) | Физики заставили свет отразиться во времени |
 | 20:20 | 3 | [2026-12-12_2020.md](2026-12-12_2020.md) | Researchers derailed AI cyberattacks with video games |
