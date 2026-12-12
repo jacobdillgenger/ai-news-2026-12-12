@@ -1,10 +1,11 @@
 # AI News · 12 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **55** digests · **130** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **56** digests · **132** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 23:09 | 2 | [2026-12-12_2309.md](2026-12-12_2309.md) | GUNNIR уместила профессиональный ускоритель Intel Arc Pro B70 в компактный MXM-формат, но… |
 | 22:45 | 1 | [2026-12-12_2245.md](2026-12-12_2245.md) | OpenAI Adds 12 Manuscripts Claiming Riemann and Abc Proofs |
 | 22:28 | 2 | [2026-12-12_2228.md](2026-12-12_2228.md) | Google Reportedly Pauses Work With AI Training-Data Provider Mercor |
 | 22:04 | 3 | [2026-12-12_2204.md](2026-12-12_2204.md) | GPT-6.3 Astra за 12 часов создала футуристическую игру в духе Cyberpunk 2077 |
