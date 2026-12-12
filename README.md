@@ -1,10 +1,11 @@
 # AI News · 12 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **8** digests · **18** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **9** digests · **19** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 03:57 | 1 | [2026-12-12_0357.md](2026-12-12_0357.md) | ИИ, который работает сутками: OpenAI представила флагманскую модель GPT-6.3 Astra — она о… |
 | 03:35 | 3 | [2026-12-12_0335.md](2026-12-12_0335.md) | Китай приблизился к созданию «искусственного Солнца»: термоядерная установка Honghuang 70… |
 | 02:47 | 1 | [2026-12-12_0247.md](2026-12-12_0247.md) | OpenAI launches flagship GPT-6.3 model with efficiency, video processing improvements |
 | 02:05 | 2 | [2026-12-12_0205.md](2026-12-12_0205.md) | Thinking Machines Releases Inkling 2 Mini Base, a 26.4B Open Base Model |
