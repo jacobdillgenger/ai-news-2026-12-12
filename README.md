@@ -1,10 +1,11 @@
 # AI News · 12 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **26** digests · **64** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **27** digests · **66** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 12:14 | 2 | [2026-12-12_1214.md](2026-12-12_1214.md) | Провал GPT-6.2 ударил по кошельку OpenAI — теперь вся надежда на GPT-6.3 Astra |
 | 11:57 | 9 | [2026-12-12_1157.md](2026-12-12_1157.md) | Поставки ИИ-ускорителей Huawei Ascend превысили 1 млн единиц |
 | 11:31 | 3 | [2026-12-12_1131.md](2026-12-12_1131.md) | GPT-6.3 Astra: Astra hört zu und denkt länger nach |
 | 11:03 | 1 | [2026-12-12_1103.md](2026-12-12_1103.md) | GPT-6.3 Astra: OpenAI wirbt vor allem mit niedrigeren Kosten pro Aufgabe |
