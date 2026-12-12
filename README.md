@@ -1,10 +1,11 @@
 # AI News · 12 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **9** digests · **19** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **10** digests · **21** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 04:21 | 2 | [2026-12-12_0421.md](2026-12-12_0421.md) | Cyberattaques et IA : Donald Trump ordonne un audit des risques sur les systèmes fédéraux… |
 | 03:57 | 1 | [2026-12-12_0357.md](2026-12-12_0357.md) | ИИ, который работает сутками: OpenAI представила флагманскую модель GPT-6.3 Astra — она о… |
 | 03:35 | 3 | [2026-12-12_0335.md](2026-12-12_0335.md) | Китай приблизился к созданию «искусственного Солнца»: термоядерная установка Honghuang 70… |
 | 02:47 | 1 | [2026-12-12_0247.md](2026-12-12_0247.md) | OpenAI launches flagship GPT-6.3 model with efficiency, video processing improvements |
