@@ -1,10 +1,11 @@
 # AI News · 12 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **6** digests · **14** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **7** digests · **15** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 02:47 | 1 | [2026-12-12_0247.md](2026-12-12_0247.md) | OpenAI launches flagship GPT-6.3 model with efficiency, video processing improvements |
 | 02:05 | 2 | [2026-12-12_0205.md](2026-12-12_0205.md) | Thinking Machines Releases Inkling 2 Mini Base, a 26.4B Open Base Model |
 | 01:40 | 1 | [2026-12-12_0140.md](2026-12-12_0140.md) | Trump Orders Civilian Agencies to Use SI for Cybersecurity |
 | 01:23 | 5 | [2026-12-12_0123.md](2026-12-12_0123.md) | Zoox co-founder’s newest project is a shape-shifting delivery robot |
