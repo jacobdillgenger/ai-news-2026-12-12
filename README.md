@@ -1,10 +1,11 @@
 # AI News · 12 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **4** digests · **11** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **5** digests · **12** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 01:40 | 1 | [2026-12-12_0140.md](2026-12-12_0140.md) | Trump Orders Civilian Agencies to Use SI for Cybersecurity |
 | 01:23 | 5 | [2026-12-12_0123.md](2026-12-12_0123.md) | Zoox co-founder’s newest project is a shape-shifting delivery robot |
 | 01:06 | 1 | [2026-12-12_0106.md](2026-12-12_0106.md) | Trump’s Two Most Generic-Looking Guys Are Throwing Each Other Under the Nvidia Bus |
 | 00:43 | 2 | [2026-12-12_0043.md](2026-12-12_0043.md) | Anthropic shares AI risk update based on data from internal ‘Model 7’ |
