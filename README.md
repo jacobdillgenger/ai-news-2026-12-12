@@ -1,10 +1,11 @@
 # AI News · 12 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **40** digests · **101** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **41** digests · **103** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 17:50 | 2 | [2026-12-12_1750.md](2026-12-12_1750.md) | Man Goes to the Hospital After ChatGPT Warns Him That He’s Experiencing Stroke Symptoms |
 | 17:08 | 1 | [2026-12-12_1708.md](2026-12-12_1708.md) | Frankreich lässt Mirage-Jets mit Künstlicher Intelligenz fliegen |
 | 16:51 | 1 | [2026-12-12_1651.md](2026-12-12_1651.md) | Исследователь попросил ИИ проверить, не шпионят ли мониторы за людьми, и случайно взломал… |
 | 16:33 | 1 | [2026-12-12_1633.md](2026-12-12_1633.md) | Director Brad Bird on Ray Gunn, AI and his advice to new animators |
