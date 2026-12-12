@@ -1,10 +1,11 @@
 # AI News · 12 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **24** digests · **52** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **25** digests · **55** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 11:31 | 3 | [2026-12-12_1131.md](2026-12-12_1131.md) | GPT-6.3 Astra: Astra hört zu und denkt länger nach |
 | 11:03 | 1 | [2026-12-12_1103.md](2026-12-12_1103.md) | GPT-6.3 Astra: OpenAI wirbt vor allem mit niedrigeren Kosten pro Aufgabe |
 | 10:42 | 1 | [2026-12-12_1042.md](2026-12-12_1042.md) | OpenAI launches new model amid growing calls to slow AI race |
 | 10:18 | 6 | [2026-12-12_1018.md](2026-12-12_1018.md) | Trump orders federal agencies to hunt down cyber vulnerabilities amid AI-fueled risks |
