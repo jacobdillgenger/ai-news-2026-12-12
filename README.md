@@ -1,10 +1,11 @@
 # AI News · 12 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **42** digests · **104** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **43** digests · **105** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 18:21 | 1 | [2026-12-12_1821.md](2026-12-12_1821.md) | Britain's AI safety watchdog laid out its first playbook for frontier models |
 | 18:06 | 1 | [2026-12-12_1806.md](2026-12-12_1806.md) | Britisches Sicherheitsinstitut will KI-Entwickler zu mehr Transparenz und Kontrolle verpf… |
 | 17:50 | 2 | [2026-12-12_1750.md](2026-12-12_1750.md) | Man Goes to the Hospital After ChatGPT Warns Him That He’s Experiencing Stroke Symptoms |
 | 17:08 | 1 | [2026-12-12_1708.md](2026-12-12_1708.md) | Frankreich lässt Mirage-Jets mit Künstlicher Intelligenz fliegen |
