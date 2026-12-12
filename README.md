@@ -1,10 +1,11 @@
 # AI News · 12 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **21** digests · **44** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **22** digests · **50** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 10:18 | 6 | [2026-12-12_1018.md](2026-12-12_1018.md) | Trump orders federal agencies to hunt down cyber vulnerabilities amid AI-fueled risks |
 | 09:51 | 2 | [2026-12-12_0951.md](2026-12-12_0951.md) | Unreal Engine 5.9: Sieben Tage, 700 Codeänderungen und jede Menge KI |
 | 09:35 | 1 | [2026-12-12_0935.md](2026-12-12_0935.md) | Твердотельный аккумулятор с плотностью энергии 450 Вт·ч/кг и сульфидным электролитом. Fac… |
 | 09:08 | 1 | [2026-12-12_0908.md](2026-12-12_0908.md) | Новые дата-центры под угрозой: строительство огромного ЦОД в Техасе приостановлено |
