@@ -1,10 +1,11 @@
 # AI News · 12 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **37** digests · **98** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **38** digests · **99** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 16:33 | 1 | [2026-12-12_1633.md](2026-12-12_1633.md) | Director Brad Bird on Ray Gunn, AI and his advice to new animators |
 | 15:42 | 3 | [2026-12-12_1542.md](2026-12-12_1542.md) | ChatGPT Plus vs Pro: What do you get with these pricy subscription plans? |
 | 15:16 | 2 | [2026-12-12_1516.md](2026-12-12_1516.md) | Forensic Analysis Reveals Chip Origins of Open-Weight AI Models |
 | 14:56 | 1 | [2026-12-12_1456.md](2026-12-12_1456.md) | Microsoft Warns That AI Is Poised to Cause a Horrendous Real-World Catastrophe |
