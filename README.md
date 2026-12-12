@@ -1,10 +1,11 @@
 # AI News · 12 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **33** digests · **90** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **34** digests · **92** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 14:40 | 2 | [2026-12-12_1440.md](2026-12-12_1440.md) | How much energy does one AI question actually use? |
 | 14:22 | 2 | [2026-12-12_1422.md](2026-12-12_1422.md) | Учёные сделали шаг к созданию «мыслящей материи» — механическая решётка научилась распозн… |
 | 14:01 | 4 | [2026-12-12_1401.md](2026-12-12_1401.md) | Легендарная японская надёжность теперь будет держаться на китайских комплектующих: BYD ст… |
 | 13:41 | 4 | [2026-12-12_1341.md](2026-12-12_1341.md) | Tesla переманивает инженеров Samsung на свой мегазавод TeraFab зарплатой до $200 000 в год |
