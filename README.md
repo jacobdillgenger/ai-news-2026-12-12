@@ -1,10 +1,11 @@
 # AI News · 12 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **16** digests · **35** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **17** digests · **37** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 08:22 | 2 | [2026-12-12_0822.md](2026-12-12_0822.md) | Успех Anthropic не даёт покоя OpenAI — создатель ChatGPT торопится на IPO уже в первой по… |
 | 07:29 | 2 | [2026-12-12_0729.md](2026-12-12_0729.md) | Разработку Российской орбитальной станции ускоряют |
 | 07:11 | 3 | [2026-12-12_0711.md](2026-12-12_0711.md) | Vétuste et surchargé, le réseau électrique britannique peine à alimenter les centres de d… |
 | 06:46 | 2 | [2026-12-12_0646.md](2026-12-12_0646.md) | Как узнать, какие авиакомпании предлагают Starlink: запущен сервис Starlink Finder |
