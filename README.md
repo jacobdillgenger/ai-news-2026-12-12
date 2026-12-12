@@ -1,10 +1,11 @@
 # AI News · 12 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **43** digests · **105** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **44** digests · **107** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 18:44 | 2 | [2026-12-12_1844.md](2026-12-12_1844.md) | OpenAI reportedly sees major revenue slowdown |
 | 18:21 | 1 | [2026-12-12_1821.md](2026-12-12_1821.md) | Britain's AI safety watchdog laid out its first playbook for frontier models |
 | 18:06 | 1 | [2026-12-12_1806.md](2026-12-12_1806.md) | Britisches Sicherheitsinstitut will KI-Entwickler zu mehr Transparenz und Kontrolle verpf… |
 | 17:50 | 2 | [2026-12-12_1750.md](2026-12-12_1750.md) | Man Goes to the Hospital After ChatGPT Warns Him That He’s Experiencing Stroke Symptoms |
