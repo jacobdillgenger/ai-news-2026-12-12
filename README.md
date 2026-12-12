@@ -1,10 +1,11 @@
 # AI News · 12 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **31** digests · **84** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **32** digests · **88** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 14:01 | 4 | [2026-12-12_1401.md](2026-12-12_1401.md) | Легендарная японская надёжность теперь будет держаться на китайских комплектующих: BYD ст… |
 | 13:41 | 4 | [2026-12-12_1341.md](2026-12-12_1341.md) | Tesla переманивает инженеров Samsung на свой мегазавод TeraFab зарплатой до $200 000 в год |
 | 13:22 | 8 | [2026-12-12_1322.md](2026-12-12_1322.md) | OpenAI, Google, and Anthropic rely on the same small group of data suppliers, study finds |
 | 12:57 | 4 | [2026-12-12_1257.md](2026-12-12_1257.md) | Studie zeigt: OpenAI, Google und Anthropic teilen sich dieselben Datenzulieferer |
